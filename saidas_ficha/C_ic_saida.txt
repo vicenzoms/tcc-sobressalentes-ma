@@ -1,0 +1,4 @@
+v=109: sem MA (6, 16) (borda da grade ampliada: False); Reativa (-1, 4, 15); Proativa (1, 1, 11)
+v=250: sem MA (6, 16) (borda da grade ampliada: False); Reativa (-1, 5, 15); Proativa (1, 1, 11)
+v=500: sem MA (7, 17) (borda da grade ampliada: False); Reativa (-1, 6, 16); Proativa (1, 1, 11)
+v=1000: sem MA (7, 18) (borda da grade ampliada: False); Reativa (-1, 6, 16); Proativa (1, 1, 11)

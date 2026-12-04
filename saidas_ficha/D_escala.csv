@@ -1,0 +1,9 @@
+﻿classe;itens;economia_R$_ano;horas_evitadas_ano;horas_impressora_ano;ocupacao_de_uma_impressora;impressoras_a_50pct;impressoras_a_100pct
+Proativa;10;7030;183;718;0,09;1;1
+Proativa;50;35150;915;3589;0,47;1;1
+Proativa;100;70300;1830;7179;0,94;2;1
+Proativa;300;210900;5490;21536;2,81;6;3
+Reativa;10;6260;5;161;0,02;1;1
+Reativa;50;31300;25;803;0,1;1;1
+Reativa;100;62600;50;1606;0,21;1;1
+Reativa;300;187800;150;4819;0,63;2;1

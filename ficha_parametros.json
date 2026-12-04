@@ -1,0 +1,45 @@
+{
+  "_comentario": "Valores da ficha v6 (peca KHK PSA3-45J35). c_orig = custo internado sem credito de tributos (FOB US$160 x PTAX 5,5430 = R$887; II 12,6%, IPI 0%, PIS 2,1%, COFINS 9,65%+0,6 ponto, ICMS-PE 20,5% por dentro; NCM 8483.40.90 a confirmar; frete fora, esta no K). h_orig_taxa e h_print_taxa sao taxas anuais sobre c_orig e c_print.",
+  "meta_disponibilidade": 0.9995,
+  "grade": {
+    "sem_MA": {
+      "s_max": 8,
+      "S_max": 18
+    },
+    "reativa": {
+      "s_max": 8,
+      "S_max": 18
+    },
+    "proativa": {
+      "s_max": 8,
+      "S_max": 18
+    }
+  },
+  "h_orig_taxa": 0.25,
+  "h_print_taxa": 0.25,
+  "parametros": {
+    "N": 6,
+    "mttf_orig": 6000.0,
+    "L_rep": 2000.0,
+    "c_orig": 1394.0,
+    "c_int": 400.0,
+    "K": 1500.0,
+    "k": 0.6,
+    "t_print": 25.1,
+    "c_print": 150.0,
+    "shelf_life": 8760.0,
+    "mtbf_imp": 500.0,
+    "mttr_imp": 72.0,
+    "p_ok": 0.85
+  },
+  "c_orig_fob": 887.0,
+  "c_orig_curva": [
+    887,
+    1000,
+    1200,
+    1394,
+    1500,
+    2000,
+    2500
+  ]
+}

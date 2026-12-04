@@ -1,0 +1,10 @@
+﻿meta_pct;estrategia;politica;custo;horas_paradas_ano;economia_vs_semMA;IC95;reativa_vs_proativa
+99,90;Sem MA;(4, 13);19650;32,2;0;0;
+99,90;Reativa;(-1, 1, 11);19066;44,7;583;49;
+99,90;Proativa;(0, 0, 10);19113;4,3;537;60;equivalentes
+99,95;Sem MA;(4, 16);19816;22,6;0;0;
+99,95;Reativa;(-1, 2, 11);19190;22,1;626;37;
+99,95;Proativa;(0, 0, 10);19113;4,3;703;59;Proativa
+99,99;Sem MA;(6, 15);20357;2,4;0;0;
+99,99;Reativa;(-1, 4, 12);19717;3,6;640;17;
+99,99;Proativa;(0, 0, 10);19113;4,3;1244;60;Proativa

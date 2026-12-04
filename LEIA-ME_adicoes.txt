@@ -1,0 +1,6 @@
+Tag v2.1-M6: codigo do simulador (simulador.py, estudos.py) identico ao v2.1-M4; acrescentados os scripts de teste, de referencia e de analise:
+- testes.py, testes2.py, testes3.py: geram o E1_verificacao.txt (Apendice B do TCC). Importam simulador.py e, os dois ultimos, simulador_p1_ref.py (referencia independente do Pacote 2) e simulador_p2_ref.py (referencia independente do Pacote 3), que estao nesta pasta. Colocar os cinco arquivos (e analitico.py) na mesma pasta de simulador.py e rodar: python testes.py ; python testes2.py ; python testes3.py.
+  Conferencia feita em 01/12/2026 com o simulador.py final: as tres saidas ficam identicas, linha a linha, as tres secoes do E1_verificacao.txt (10, 33 e 13 linhas).
+- extra_4_15.py e extra_4_15_saida.txt: horas paradas com IC e economias contra a politica (4, 15).
+- extra_rota_formal.py, extra_rota_formal_saida.txt e E5_rota_formal.csv: pontos adicionais da sensibilidade para a rota de importacao formal (K = 3.150 e 5.670 R$/pedido; c_int = 73 R$/troca), 1.000 replicas, semente 3003, grade de S ate 26; Tabela 4.11 do TCC (junto de E5_complementar.csv). Roda sobre estudos.py sem altera-lo: python extra_rota_formal.py
+- estudo_m2_peca.py, figura_lambdaL.py, M2_curva_lambdaL.csv e Fig_horas_paradas_x_lambdaL.png: curva de lambda*L (Figura 3.1 e Tabela B.7).

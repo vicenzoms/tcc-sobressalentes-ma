@@ -1,0 +1,28 @@
+Marco 6b (02/12/2026): acrescimos ao pacote de codigo. simulador.py e estudos.py ficam congelados (identicos ao v2.1-M4); o caso base nao muda.
+
+PARTE A - vida Weibull da peca impressa
+- simulador_bp.py: copia de simulador.py com sete alteracoes (ver simulador_bp.diff): parametro beta_p (padrao 1,0); sortear_vida(m, eta, beta) por transformada inversa; escala eta_p = k*MTTF_o/Gamma(1+1/beta_p) so para a peca impressa; contador de impressas que quebram (saida impressas_quebram_ano). A original segue exponencial (par.beta).
+- testes_bp.py -> E6_testes_A.txt: A.1 (beta_p = 1 identico ao simulador.py, 2.640 comparacoes exatas por politica, 5 politicas), A.2 (media da vida e F(825 h) com k = 0,3 contra a formula, beta_p = 1, 2 e 3), A.3 (caso base: sem MA (4, 16) a R$ 19.816; reativa (-1, 2, 11) 626 +- 37; proativa (0, 0, 10) 703 +- 59). Os tres PASSAM.
+
+PARTE B - materiais mais baratos
+- e6_weibull_material.py -> E6_weibull_material.csv: 36 pontos (beta_p 1, 2, 3 x k 0,1; 0,2; 0,3; 0,6 x c_print 50, 100, 150); selecao em tres estagios (sementes 1001, 2002, 3003; 1.000 replicas no estagio 3). Importa simulador_bp.py no lugar de simulador.py (sys.modules) e nao altera estudos.py.
+- e6_figuras.py -> fig_E6_1_economia_x_k.png, fig_E6_2_mapa_k_cprint.png, E6_k_minimo.csv (k minimo para igualar a economia do PA6, com o mesmo beta_p).
+- Preco dos filamentos (Terabyte Shop, 02/12/2026): PLA R$ 79,99/kg; PETG R$ 89,99/kg; massa 0,254 kg; tempo de impressao 25,1 h (sem mudanca de perfil).
+
+PARTE C e D - horas em valor e escala
+- extra_C_D.py -> C_horas_em_valor.csv, D_escala.csv, C_D_resumo.txt, fig_C_valor_hora.png: valor da hora parada v em 0, 109, 250, 500 e 1.000 R$/h (R$ 109 = 327/3), ponto da fronteira de Pareto que minimiza custo + v*horas por classe; escala para 10, 50, 100 e 300 itens (proativa: 2,86 tentativas x 25,1 h = 71,8 h/item/ano; impressora 0,874 x 8.760 = 7.657 h/ano).
+
+PARTE E
+- fig_5_1_caminho.py -> fig_5_1_caminho.png (Figura 5.1).
+
+Itens de 02/12 do orientador
+- extra_borda_K.py -> extra_borda_K_saida.txt: K = 3.000 e 3.150 com grade de S ate 26: reativa (-1, 1, 18), 26,31 +- 1,13 h contra a meta de 26,28 h.
+
+Tag sugerida: v2.1-M6b (os arquivos da tag v2.1-M6 ficam como estao).
+
+FECHAMENTO DE 05/12/2026 (numeros congelados)
+- Sequencia do E6, nesta ordem: python e6_weibull_material.py (selecao em tres estagios -> E6_weibull_material_selecao3estagios.csv); python e6_envelope.py (avaliacao cruzada -> E6_weibull_material.csv, E6_envelope_log.txt); python e6_figuras.py (figuras E6.1 e E6.2, E6_k_minimo.csv). Rodada numa pasta vazia (copia do pacote sem as saidas E6): os seis arquivos E6_* e as duas figuras sairam identicos (cmp) aos entregues.
+- e6_envelope.py: candidatas = todas as politicas escolhidas pela selecao em algum dos 36 pontos (4 da reativa, 8 da proativa); em cada (beta_p, k) so ficam as que cumprem a meta como no estagio 2 (400 replicas, semente 2002, disponibilidade >= 99,95%); em cada (beta_p, k, c_print) escolhe-se a de menor custo medio em 1.000 replicas da semente 3003, com a economia pareada contra a (4, 16). Conferencias: a economia nunca sobe com c_print e nunca cai quando k sobe (log). 31 das 72 linhas mudaram em relacao a selecao em tres estagios (economia de R$ 5 a R$ 103 maior); 27 em relacao a versao so com o envelope em c_print (erro de escolha maximo de R$ 72 por ano).
+- Resultados: caso base (beta_p = 1, k = 0,6, R$ 150) continua em R$ 703; PA6 com desgaste: R$ 873 (beta_p = 2) e R$ 924 (beta_p = 3); k minimo em R$ 100: 0,38, 0,33 e 0,30; em R$ 50: 0,24, 0,20 e 0,22.
+- extra_C_ic.py -> C_horas_em_valor.csv, C_ic_saida.txt, fig_C_valor_hora.png: v = 109, 250, 500 e 1.000; escolha na fronteira de Pareto (E4_pareto.csv: 1.000 replicas da semente 3003) com a grade da sem MA ampliada (s ate 9, S ate 24) tambem com 1.000 replicas; economia em custo + v x horas pareada nas mesmas replicas, com IC de 95%. Em v = 1.000 a sem MA escolhida, (7, 18), fica no interior da grade ampliada. extra_C_D.py grava so a escolha em C_horas_em_valor_escolha.csv.
+- fig_5_1_caminho.py -> fig_5_1_caminho.png (Figura 5.1).

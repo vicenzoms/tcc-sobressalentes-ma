@@ -1,0 +1,7 @@
+﻿classe;linha;politica;avaliada_com;custo;horas_paradas_ano;dentro_da_meta;economia_vs_semMA;IC95
+Reativa;projetada;(-1, 1, 13);perfeita;19131;22,1;sim;685;45
+Reativa;erro;(-1, 1, 13);caso;19155;37,5;nao;661;45
+Reativa;correta;(-1, 2, 11);caso;19190;22,1;sim;626;37
+Proativa;projetada;(0, 0, 10);perfeita;19049;0,9;sim;767;59
+Proativa;erro;(0, 0, 10);caso;19113;4,3;sim;703;59
+Proativa;correta;(0, 0, 10);caso;19113;4,3;sim;703;59

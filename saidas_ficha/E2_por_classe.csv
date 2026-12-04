@@ -1,0 +1,7 @@
+﻿mttr_imp;A_impressora;E_Lef_h;pol_reativa;custo_reativa;horas_reativa;economia_reativa;IC_reativa;pol_proativa;custo_proativa;horas_proativa;economia_proativa;IC_proativa;dif_custo_pro_menos_rea;IC_dif_custo;dif_horas_pro_menos_rea;IC_dif_horas;melhor_ou_equivalentes;A_exato
+0;1,0;29,5;(-1, 1, 14);19195;24,6;621;44;(0, 0, 10);19113;1,3;704;59;-82;66;-23,3;0,8;Proativa;1,0
+24;0,954;32,0;(-1, 2, 12);19227;16,3;589;36;(0, 0, 10);19113;1,8;703;59;-114;60;-14,5;0,7;Proativa;0,9542
+72;0,874;42,8;(-1, 2, 11);19190;22,1;626;37;(0, 0, 10);19113;4,3;703;59;-77;62;-17,9;1,1;Proativa;0,8741
+168;0,749;81,7;(-1, 3, 12);19409;15,8;407;26;(0, 0, 10);19083;21,8;733;59;-326;61;6,0;2,4;Proativa;0,7485
+336;0,598;184,4;(-1, 3, 14);19473;20,1;344;22;(1, 1, 11);19347;18,3;469;49;-126;52;-1,8;3,1;Proativa;0,5981
+720;0,41;497,0;(-1, 4, 13);19686;14,7;130;16;(0, 3, 12);19458;25,7;358;26;-228;22;11,1;2,3;Proativa;0,4098

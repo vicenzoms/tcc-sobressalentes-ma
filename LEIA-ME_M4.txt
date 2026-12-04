@@ -1,0 +1,26 @@
+estudos.py v2.1 - rodado com a ficha v6 (ficha_parametros.json; c_orig = custo internado sem credito de tributos, R$ 1.394; FOB R$ 887)
+Python 3.13.18, numpy 2.5.3. Sementes: estagio 1 = 1001, estagio 2 = 2002, estagio 3 = 3003, Pareto = 3003. Zona de indiferenca DELTA = R$ 50/ano.
+Tag sugerida: v2.1-M4 (a v2-M4 ficou com o c_orig de R$ 887).
+
+Uso (numa pasta com os 6 arquivos .py/.json abaixo):
+  python estudos.py ficha        ~12 min   gera saidas_ficha/ (25 arquivos)
+  python estudos.py provisorio   gera saidas_provisorio/ (igual ao v1-M4)
+  python conferencia.py          conferencia contra valores de referencia (34/34)
+Arquivos: estudos.py, estudo_m2_peca.py, simulador.py, analitico.py, conferencia.py, ficha_parametros.json.
+Teste de reproducao: o pacote foi copiado para uma pasta vazia e rodado; os 25 arquivos de saidas_ficha sairam identicos (cmp) aos entregues.
+
+Saidas de saidas_ficha/:
+ E2_por_classe.csv, fig2                         MTTR 0 a 720 h; MTTR = 0: impressora sem paradas
+ E3_tres_linhas.csv                              por classe: projetada (impressora perfeita), erro (a mesma, na impressora do caso), correta; 1.000 replicas em todas as colunas
+ E3_preco_da_confiabilidade.csv                  custo de a impressora nao ser perfeita (correta - projetada) e efeito da correcao (custo e horas)
+ E3_horas_x_impressora.csv, fig3_E3_tres_politicas.png   horas paradas x disponibilidade da impressora para tres politicas (1.000 replicas)
+ E4_comparacao_na_meta.csv, E4_decomposicao_custo.csv, E4_diferenca_decomposicao.csv (inclui Proativa - Reativa),
+ E4_diferenca_pareada_proativa_menos_reativa.csv, E4_metricas_impressa.csv, fig4 (com total)
+ E4_pareto.csv, fig1                              toda a grade, 1.000 replicas, semente 3003
+ E4_equivalentes.csv, E4_erro_de_escolha.csv      politicas na meta equivalentes a escolhida (|dif| < DELTA ou < IC) e erro de escolha maximo
+ E5_sensibilidade.csv, fig5                       k, c_print (100 a 3.000), validade (4.380 h a sem validade), por classe
+ E5_complementar.csv                              K, c_int, h_orig e p_ok nos extremos da faixa (selecao da sem MA refeita em cada ponto)
+ V1_mapa_economia_x_Lrep.csv, fig6                preco (FOB, internado, 2.500) x L_rep, em % do custo sem MA, marcador = classe escolhida, eixo superior lambda L
+ V2_metas.csv                                     metas de 99,90, 99,95 e 99,99%
+ V3_economia_x_corig.csv, fig7                    economia das duas classes em funcao do preco da original (887 a 2.500)
+ ambiente.txt                                     versoes e sementes

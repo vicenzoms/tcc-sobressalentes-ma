@@ -1,0 +1,36 @@
+Conferencia do Pacote 4 contra a referencia (parametros provisorios). 34 de 34 itens dentro do criterio.
+
+OK  E2 mttr=0: medido (0, 0, 7) custo 29872 | referencia (0, 0, 7) custo 29872 
+OK  E2 mttr=24: medido (0, 0, 7) custo 29872 | referencia (0, 0, 7) custo 29872 
+OK  E2 mttr=72: medido (0, 0, 7) custo 29792 | referencia (0, 0, 7) custo 29792 
+OK  E2 mttr=168: medido (0, 0, 8) custo 30022 | referencia (0, 0, 8) custo 30022 
+OK  E2 mttr=336: medido (1, 1, 6) custo 30318 | referencia (1, 1, 6) custo 30318 
+OK  E2 mttr=720: medido (2, 2, 9) custo 30714 | referencia (2, 2, 9) custo 30714 
+OK  E3 Reativa politica escolhida: medido (-1, 1, 9) | referencia (-1, 1, 9) 
+OK  E3 Reativa (-1, 1, 9) avaliada aqui, perfeita: medido 19.4 h | referencia 19.1 h 
+OK  E3 Reativa (-1, 1, 9) avaliada aqui, A=0,874: medido 37.4 h | referencia 37.4 h 
+OK  E3 Reativa (-1, 1, 9) avaliada aqui, A=0,749: medido 83.0 h | referencia 83.0 h 
+OK  E3 Reativa (-1, 1, 9) avaliada aqui, A=0,598: medido 163.6 h | referencia 163.6 h 
+OK  E3 Reativa (-1, 1, 9) avaliada aqui, A=0,410: medido 298.9 h | referencia 298.9 h 
+OK  E3 Proativa politica escolhida: medido (0, 0, 8) | referencia (0, 0, 7) 
+OK  E3 Proativa (0, 0, 7) avaliada aqui, perfeita: medido 0.4 h | referencia 0.6 h 
+OK  E3 Proativa (0, 0, 7) avaliada aqui, A=0,874: medido 5.3 h | referencia 5.3 h 
+OK  E3 Proativa (0, 0, 7) avaliada aqui, A=0,749: medido 29.5 h | referencia 29.5 h 
+OK  E3 Proativa (0, 0, 7) avaliada aqui, A=0,598: medido 113.7 h | referencia 113.7 h 
+OK  E3 Proativa (0, 0, 7) avaliada aqui, A=0,410: medido 346.3 h | referencia 346.3 h 
+OK  E4 Sem MA: medido (5, 11) custo 31720 horas 13,4 economia 0 +- 0 | referencia (5, 11) custo 31720 horas 13.4 economia None 
+OK  E4 Reativa: medido (-1, 2, 9) custo 30159 horas 18,6 economia 1562 +- 70 | referencia (-1, 2, 9) custo 30159 horas 18.6 economia (1562, 70) 
+OK  E4 Proativa: medido (0, 0, 8) custo 29691 horas 4,5 economia 2029 +- 118 | referencia (0, 0, 8) custo 29691 horas 4.5 economia (2029, 118) 
+OK  E4 proativa - sem MA, compra: medido -772 | referencia -772 
+OK  E4 proativa - sem MA, pedidos: medido -605 | referencia -605 
+OK  E4 proativa - sem MA, posse de originais: medido -2280 | referencia -2280 
+OK  E4 proativa - sem MA, impressao: medido 572 | referencia 572 
+OK  E4 proativa - sem MA, intervencao: medido 1022 | referencia 1022 
+OK  E5 (estagio 1) k=0,1: medido (0, 2, 10) economia 1098 | referencia (0, 2, 10) economia 1098 
+OK  E5 (estagio 1) k=0,3: medido (0, 0, 7) economia 1896 | referencia (0, 0, 7) economia 1896 
+OK  E5 (estagio 1) k=0,6: medido (0, 0, 7) economia 2257 | referencia (0, 0, 7) economia 2257 
+OK  E5 (estagio 1) k=1,0: medido (0, 0, 7) economia 2286 | referencia (0, 0, 7) economia 2286 
+OK  E5 (estagio 1) c_print=150: medido (0, 0, 7) economia 1896 | referencia (0, 0, 7) economia 1896 
+OK  E5 (estagio 1) c_print=600: medido (-1, 2, 9) economia 1019 | referencia (-1, 2, 9) economia 1019 
+OK  E5 (estagio 1) c_print=1500: medido (-1, 3, 10) economia 200 | referencia (-1, 3, 10) economia 200 
+OK  E5 (estagio 1) c_print=3000: medido (-1, 4, 11) economia -46 | referencia (-1, 4, 11) economia -46 

@@ -1,0 +1,18 @@
+Horas paradas por ano na meta de 99,95%: sem MA 22,6; reativa 22,1; proativa 4,3.
+Proativa: 18,3 h a menos por ano (81%); reativa: 0,5 h a menos.
+Mesmo servico: meta de 99,99% = 5,3 h. Sem MA (6, 15): R$ 20.357/ano e 2,4 h; proativa (0, 0, 10): R$ 19.113/ano e 4,3 h (a proativa do caso, na meta de 99,95%, tem 4,3 h, abaixo de 5,3 h, a R$ 19.113). A sem MA custa R$ 1.244 a mais por ano que a proativa do caso para entregar horas parecidas.
+Valor de referencia da hora parada: R$ 327 (c_int 400 - mao de obra 73) / 3 h = R$ 109,0/h, arredondado a R$ 109/h (derivado do c_int declarado, nao e medida independente).
+v = R$ 0/h: sem MA (0, 7) (2.178,7 h); reativa (-1, 0, 10) (77,9 h), economia R$ -1.192; proativa (0, 0, 10) (4,3 h), economia R$ -1.359
+v = R$ 109/h: sem MA (6, 16) (1,6 h); reativa (-1, 4, 15) (2,3 h), economia R$ 523; proativa (1, 1, 11) (0,2 h), economia R$ 1.166
+v = R$ 250/h: sem MA (6, 16) (1,6 h); reativa (-1, 5, 15) (0,9 h), economia R$ 494; proativa (1, 1, 11) (0,2 h), economia R$ 1.355
+v = R$ 500/h: sem MA (7, 17) (0,2 h); reativa (-1, 6, 16) (0,2 h), economia R$ 375; proativa (1, 1, 11) (0,2 h), economia R$ 1.384
+v = R$ 1000/h: sem MA (7, 18) (0,1 h); reativa (-1, 6, 16) (0,2 h), economia R$ 373; proativa (1, 1, 11) (0,2 h), economia R$ 1.367
+E3 em valor: a reativa projetada com impressora perfeita perde 15,4 h por ano; a R$ 109/h sao R$ 1.679 por ano, contra R$ 35 ± 53 para corrigir.
+
+Parte D. A = 0,874; horas disponiveis da impressora = A x 8.760 = 7.657 h/ano.
+Proativa: 2,86 tentativas/ano x 25.1 h = 71,8 h/item/ano; maximo de itens por impressora a 100%: 107; a 50%: 53.
+Reativa: 0,64 tentativas/ano x 25.1 h = 16,1 h/item/ano; maximo de itens por impressora a 100%: 477; a 50%: 238.
+  10 itens: economia R$ 7.030/ano; horas evitadas 183; impressoras a 50%: 1 (a 100%: 1); ocupacao de uma impressora 9%
+  50 itens: economia R$ 35.150/ano; horas evitadas 915; impressoras a 50%: 1 (a 100%: 1); ocupacao de uma impressora 47%
+  100 itens: economia R$ 70.300/ano; horas evitadas 1.830; impressoras a 50%: 2 (a 100%: 1); ocupacao de uma impressora 94%
+  300 itens: economia R$ 210.900/ano; horas evitadas 5.490; impressoras a 50%: 6 (a 100%: 3); ocupacao de uma impressora 281%

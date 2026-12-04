@@ -1,0 +1,2 @@
+K = 3000: reativa (-1, 1, 18), horas paradas no estagio 3 = 26.31 ± 1.13 (meta 26.28); S_max final da grade = 26
+K = 3150: reativa (-1, 1, 18), horas paradas no estagio 3 = 26.31 ± 1.13 (meta 26.28); S_max final da grade = 26

@@ -1,0 +1,4 @@
+﻿estrategia;escolhida;custo;horas_paradas_ano;economia_vs_semMA;IC95;fracao_com_impressa;economia_equivalente_a_zero;avisos
+Sem MA;(4, 16);19816;22,6;0;0;0,0;;
+Reativa;(-1, 2, 11);19190;22,1;626;37;0,005;nao;
+Proativa;(0, 0, 10);19113;4,3;703;59;0,03;nao;

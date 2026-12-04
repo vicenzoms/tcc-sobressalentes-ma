@@ -1,0 +1,20 @@
+=== Teste A.1: regressao (beta_p = 1) ===
+  sem MA (4, 16) [Tabela 4.1]: identico (2640 comparacoes exatas, sementes 1001 e 3003, 60 replicas cada)
+  reativa (-1, 2, 11) [Tabela 4.1]: identico (2640 comparacoes exatas, sementes 1001 e 3003, 60 replicas cada)
+  proativa (0, 0, 10) [Tabela 4.1]: identico (2640 comparacoes exatas, sementes 1001 e 3003, 60 replicas cada)
+  sem MA (3, 12): identico (2640 comparacoes exatas, sementes 1001 e 3003, 60 replicas cada)
+  proativa (1, 2, 9): identico (2640 comparacoes exatas, sementes 1001 e 3003, 60 replicas cada)
+A.1: PASSA
+
+=== Teste A.2: vida da impressa (k = 0,3; MTTF_o = 6.000 h) ===
+  beta_p=1: eta=1,800.0 h | media 1,797.1 ± 11.2 (formula 1.800) dentro | F(825) simulada 0.3681 ± 0.0030 (formula 0.3677) dentro
+  beta_p=2: eta=2,031.1 h | media 1,798.7 ± 5.8 (formula 1.800) dentro | F(825) simulada 0.1529 ± 0.0022 (formula 0.1521) dentro
+  beta_p=3: eta=2,015.7 h | media 1,801.1 ± 4.1 (formula 1.800) dentro | F(825) simulada 0.0662 ± 0.0015 (formula 0.0663) dentro
+A.2: PASSA
+  conferencia pelo simulador (impressas que quebram por ano, politica proativa (0, 0, 10), impressora perfeita): ver E6_weibull_material.csv
+
+=== Teste A.3: caso base (beta_p = 1, k = 0,6, c_print = R$ 150) ===
+  sem MA (4, 16): custo 19,816
+  Reativa: (-1, 2, 11) custo 19,190 horas 22.1 economia 626 ± 37
+  Proativa: (0, 0, 10) custo 19,113 horas 4.3 economia 703 ± 59
+A.3: PASSA (identico ao E4)

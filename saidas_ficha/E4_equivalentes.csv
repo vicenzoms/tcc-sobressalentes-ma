@@ -1,0 +1,8 @@
+﻿estrategia;escolhida;politica_equivalente;custo;horas_paradas_ano;dif_custo_outra_menos_escolhida;IC95;marca
+Sem MA;(4, 16);(4, 16);19816;22,6;0,0;0,0;escolhida
+Reativa;(-1, 2, 11);(-1, 2, 11);19190;22,1;0,0;0,0;escolhida
+Reativa;(-1, 2, 11);(-1, 2, 12);19225;21,5;35,1;45,1;equivalente
+Proativa;(0, 0, 10);(0, 0, 9);19171;4,7;57,8;72,6;equivalente
+Proativa;(0, 0, 10);(0, 0, 10);19113;4,3;0,0;0,0;escolhida
+Proativa;(0, 0, 10);(0, 0, 11);19180;4,8;66,6;71,2;equivalente
+Proativa;(0, 0, 10);(0, 0, 12);19167;4,7;53,6;68,8;equivalente
